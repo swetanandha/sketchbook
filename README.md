@@ -1,21 +1,17 @@
-# Sketchbook Privacy Policy
+# Sketchbook Official Website
 
-This repository contains the official Privacy Policy for the iOS app **Sketchbook**.
+This repository contains:
 
-## Live Website (After Enabling GitHub Pages)
+- Privacy Policy (index.html)
+- Terms & Conditions (terms.html)
+- Support Page (support.html)
 
-Once uploaded to GitHub:
+To publish:
 
-1. Go to **Settings**
-2. Click **Pages**
-3. Under "Branch", select **main**
-4. Click **Save**
+1. Upload to a public GitHub repository
+2. Go to Settings → Pages
+3. Select branch 'main'
+4. Save
 
-Your privacy policy will be available at:
-
-https://yourusername.github.io/sketchbook-privacy/
-
----
-
-Developer: Sweta R. Patel  
-Contact: swetanandha93@gmail.com
+Your site will be live at:
+https://yourusername.github.io/repository-name/
